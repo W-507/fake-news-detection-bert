@@ -1,0 +1,5 @@
+out/
+fake-news-bert/
+errors.csv
+.ipynb_checkpoints/
+__pycache__/
