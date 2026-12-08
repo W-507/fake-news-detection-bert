@@ -1,0 +1,43 @@
+{
+  "model": "bert-base-uncased",
+  "max_length": 256,
+  "seed": 42,
+  "epochs": 2,
+  "learning_rate": 2e-05,
+  "batch_size": 16,
+  "weight_decay": 0.01,
+  "split_sizes": {
+    "test": 8117,
+    "validation": 8115,
+    "train": 24347
+  },
+  "test_scores": {
+    "TF-IDF + LR": {
+      "accuracy": 0.966859677220648,
+      "fake precision": 0.9626020542533579,
+      "fake recall": 0.9664198836594394,
+      "fake f1": 0.9645071909222852,
+      "real precision": 0.9706018518518519,
+      "real recall": 0.9672433679354094,
+      "real f1": 0.9689196995956095
+    },
+    "BERT": {
+      "accuracy": 0.9886657632130097,
+      "fake precision": 0.9868073878627969,
+      "fake recall": 0.9888947646747752,
+      "fake f1": 0.9878499735868991,
+      "real precision": 0.9902935058932285,
+      "real recall": 0.9884659746251442,
+      "real f1": 0.9893788963287924
+    }
+  },
+  "near_duplicates": 139,
+  "scores_without_near_duplicates": {
+    "TF-IDF + LR": {
+      "accuracy": 0.9667836550513913
+    },
+    "BERT": {
+      "accuracy": 0.9885936324893457
+    }
+  }
+}
